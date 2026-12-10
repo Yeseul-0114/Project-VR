@@ -7,16 +7,15 @@ using UnityEngine.XR.Interaction.Toolkit.Interactables;
 public class TextSelect : MonoBehaviour
 {
     [SerializeField] private XRSimpleInteractable _interactable;
+    [SerializeField] private Image _image;
     
-    private Image _image;
     private Color _currentColor;
 
     private void Awake()
     {
-        _image = GetComponent<Image>();
         _currentColor = _image.color;
-    }
-
+    }      
+    
     private void OnEnable()
     {
         _interactable.firstHoverEntered.AddListener(OnFirstHoverEntered);
@@ -31,6 +30,7 @@ public class TextSelect : MonoBehaviour
 
     private void OnFirstHoverEntered(HoverEnterEventArgs args)
     {
+        Debug.Log("OnFirstHoverEntered");
         _image.color = new Color(255, 255, 0, 118);
     }
 

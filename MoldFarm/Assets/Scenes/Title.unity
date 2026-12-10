@@ -308,6 +308,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1484892103}
+  - {fileID: 1643653783}
   - {fileID: 1268624381}
   - {fileID: 2041820727}
   - {fileID: 339155808}
@@ -672,6 +673,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TextSelect
   _interactable: {fileID: 279693949}
+  _image: {fileID: 279693950}
 --- !u!114 &279693949
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2561,6 +2563,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TextSelect
   _interactable: {fileID: 557505496}
+  _image: {fileID: 557505497}
 --- !u!114 &557505496
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3481,7 +3484,6 @@ Transform:
   - {fileID: 993858204}
   - {fileID: 1646126297}
   - {fileID: 38082930}
-  - {fileID: 1643653783}
   - {fileID: 959081623}
   - {fileID: 282812729}
   - {fileID: 1555510930}
@@ -3856,6 +3858,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TextSelect
   _interactable: {fileID: 948151539}
+  _image: {fileID: 948151540}
 --- !u!114 &948151539
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6549,11 +6552,11 @@ Transform:
   m_GameObject: {fileID: 1643653780}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.1103622, y: 0.9081763, z: 0.7384591}
+  m_LocalPosition: {x: -0.4861122, y: 1.1321663, z: 2.896789}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 787216541}
+  m_Father: {fileID: 38082930}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1646126296
 GameObject:
@@ -7288,6 +7291,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TextSelect
   _interactable: {fileID: 1848854306}
+  _image: {fileID: 1848854307}
 --- !u!114 &1848854306
 MonoBehaviour:
   m_ObjectHideFlags: 0
