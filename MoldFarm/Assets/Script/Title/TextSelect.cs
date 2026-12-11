@@ -28,13 +28,12 @@ public class TextSelect : MonoBehaviour
         _interactable.lastHoverExited.AddListener(OnLastHoverExited);
     }
 
-    private void OnFirstHoverEntered(HoverEnterEventArgs args)
+    public void OnFirstHoverEntered(HoverEnterEventArgs args)
     {
-        Debug.Log("OnFirstHoverEntered");
         _image.color = new Color(255, 255, 0, 118);
     }
 
-    private void OnLastHoverExited(HoverExitEventArgs args)
+    public void OnLastHoverExited(HoverExitEventArgs args)
     {
         _image.color = _currentColor;
     }
