@@ -308,7 +308,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1484892103}
-  - {fileID: 1643653783}
   - {fileID: 1268624381}
   - {fileID: 2041820727}
   - {fileID: 339155808}
@@ -5992,7 +5991,7 @@ Animator:
   m_GameObject: {fileID: 1484892102}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: bb68e6d5ce6464543bdbc72d4af55591, type: 2}
+  m_Controller: {fileID: 9100000, guid: 71e6c1e9dde99514f8ac6be94a2bf885, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -6556,7 +6555,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 38082930}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1646126296
 GameObject:
@@ -8446,6 +8445,7 @@ SceneRoots:
   - {fileID: 832575519}
   - {fileID: 248701858}
   - {fileID: 1940304539}
+  - {fileID: 1643653783}
   - {fileID: 787216541}
   - {fileID: 751731515}
   - {fileID: 440963818}
