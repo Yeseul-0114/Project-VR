@@ -8,13 +8,6 @@ public class WoodCart : MonoBehaviour
     [SerializeField] private GameObject _infoPopup;
     [SerializeField] private TextMeshProUGUI[] _conutText = new TextMeshProUGUI[3];
 
-    private Outline _outline;
-
-    private void Awake()
-    {
-        _outline = GetComponent<Outline>();
-    }
-
     private void Update()
     {
         ChackWood();
@@ -77,7 +70,6 @@ public class WoodCart : MonoBehaviour
 
     public void OnContact()
     {
-        _outline.enabled = true;
         _infoPopup.SetActive(true);
         _conutText[0].text = "화이트 / " + PlayerData.Instance._haveWood_W;
         _conutText[1].text = "옐로우 / " + PlayerData.Instance._haveWood_Y;
@@ -86,7 +78,6 @@ public class WoodCart : MonoBehaviour
 
     public void DisContact()
     {
-        _outline.enabled = false;
         _infoPopup.SetActive(false);
     }
 

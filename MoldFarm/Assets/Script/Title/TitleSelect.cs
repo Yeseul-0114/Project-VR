@@ -4,7 +4,7 @@ using UnityEngine.UI;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
-public class TextSelect : MonoBehaviour
+public class TitleSelect : MonoBehaviour
 {
     [SerializeField] private XRSimpleInteractable _interactable;
     [SerializeField] private Image _image;
@@ -30,11 +30,22 @@ public class TextSelect : MonoBehaviour
 
     public void OnFirstHoverEntered(HoverEnterEventArgs args)
     {
-        _image.color = new Color(255, 255, 0, 118);
+        _image.color = Color.softYellow;
     }
 
     public void OnLastHoverExited(HoverExitEventArgs args)
     {
         _image.color = _currentColor;
     }
+    //===============================================================
+    
+    public void Exit()
+    {
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
+    }
+    
 }
