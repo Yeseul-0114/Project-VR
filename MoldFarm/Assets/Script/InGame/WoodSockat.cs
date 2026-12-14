@@ -16,6 +16,7 @@ public class WoodSockat : MonoBehaviour
             _nutrientRang.fillAmount = 1;
             other.gameObject.GetComponent<XRGrabInteractable>().enabled = false; // 다시 못 뺌
             _crrunteWood = other.gameObject;
+            
         }
     }
 }
