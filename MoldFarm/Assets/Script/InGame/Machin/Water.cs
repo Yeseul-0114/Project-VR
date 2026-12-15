@@ -17,14 +17,12 @@ public class Water : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Water"))
         {
-            Debug.Log("물 안줌");
             other.gameObject.GetComponent<WaterGage>()._isWater = false;
         }
     }
 
     private void OnDestroy()
     {
-        Debug.Log("파괴하면서 수정");
         if (_current == null) return;
         _current.GetComponent<WaterGage>()._isWater = false;
     }

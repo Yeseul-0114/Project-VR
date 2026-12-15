@@ -7,14 +7,13 @@ public class WaterGage : MonoBehaviour
     [SerializeField] private Image _waterGage;
     
     public bool _isWater;
-    private int _tempLevel;
 
     private void OnEnable() => Reset();
 
     private void Update()
     {
         Water();
-       // Dry();
+        Dry();
     }
 
     private void Reset()
@@ -34,8 +33,11 @@ public class WaterGage : MonoBehaviour
     {
         if (!_isWater && _waterGage.fillAmount > 0.1f)
         {
-            _tempLevel = PlayerData.Instance._FarmTemp[_lineNum];
-            _waterGage.fillAmount -= 0.001f * Time.deltaTime * _tempLevel + 1;
+            int _tempLevel = PlayerData.Instance._FarmTemp[_lineNum];
+            if (_tempLevel > 0)
+            {
+                _waterGage.fillAmount -= 0.001f * Time.deltaTime * _tempLevel;
+            }
         }
     }
 }
