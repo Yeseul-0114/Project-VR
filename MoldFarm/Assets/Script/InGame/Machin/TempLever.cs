@@ -10,7 +10,6 @@ public class TempLever : MonoBehaviour
     
     [SerializeField] private GameObject _arrow;
     [SerializeField] private Transform[] _arrowTransform;
-    [SerializeField] private Image[] _lamp;
     
     public int _index = 0;
     private bool _isCorutine;
@@ -18,20 +17,8 @@ public class TempLever : MonoBehaviour
     private Vector2 _vector2;
     private bool _isSelected;
     private Coroutine _currentCoroutine;
-
-    private void OnEnable()
-    {
-        _buttonMove.action.Enable();
-        _buttonMove.action.performed += GetValue;
-    }
-
-    private void OnDisable()
-    {
-        _buttonMove.action.Disable();
-        _buttonMove.action.performed -= GetValue;
-    }
-
-    private void GetValue(InputAction.CallbackContext ctx)
+    
+    private void ReadValue(InputAction.CallbackContext ctx)
     {
         _vector2 = _buttonMove.action.ReadValue<Vector2>().normalized;
         Debug.Log(_vector2);
@@ -40,12 +27,16 @@ public class TempLever : MonoBehaviour
     
     public void Select()
     {
+        _buttonMove.action.Enable();
+        _buttonMove.action.performed += ReadValue;
         _isSelected = true;
         _arrow.SetActive(true);
     }
 
     public void Deselect()
     {
+        _buttonMove.action.Disable();
+        _buttonMove.action.performed -= ReadValue;
         _isSelected = false;
         
         if (_isCorutine)
@@ -72,12 +63,6 @@ public class TempLever : MonoBehaviour
             gameObject.transform.position += new Vector3(0,0.15f,0);
         }
         _arrow.transform.position = _arrowTransform[_index].position;
-
-        /*for (int i = 0; i < _lamp.Length; i++)
-        {
-            if (i == _index) _lamp[i].enabled = true;
-            else _lamp[i].enabled = false;
-        }*/
     }
 
     private IEnumerator OffUi()

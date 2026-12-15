@@ -33,7 +33,6 @@ public class WoodSockat : MonoBehaviour
         // 꽂은 나무 다시 빼지 못하게하기.
         
         args.interactableObject.transform.GetComponent<BoxCollider>().enabled = false;
-       
     }
 
     private void Update()
