@@ -33,8 +33,7 @@ public class WoodSockat : MonoBehaviour
         // 꽂은 나무 다시 빼지 못하게하기.
         
         args.interactableObject.transform.GetComponent<BoxCollider>().enabled = false;
-       // args.interactableObject.transform.GetComponent<XRSimpleInteractable>().enabled = false;
-       // args.interactableObject.transform.GetComponent<Rigidbody>().isKinematic = true;
+       
     }
 
     private void Update()
@@ -42,8 +41,6 @@ public class WoodSockat : MonoBehaviour
         if (_nutrientRang.fillAmount <= 0)
         {
             _temp.transform.GetComponent<BoxCollider>().enabled = true;
-          //  _temp.transform.GetComponent<XRSimpleInteractable>().enabled = true;
-           // _temp.transform.GetComponent<Rigidbody>().isKinematic = false;
         }
     }
 

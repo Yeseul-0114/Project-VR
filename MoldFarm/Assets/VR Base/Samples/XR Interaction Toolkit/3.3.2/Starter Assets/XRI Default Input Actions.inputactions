@@ -3405,9 +3405,9 @@
             "actions": [
                 {
                     "name": "JoyStick",
-                    "type": "Value",
+                    "type": "Button",
                     "id": "4e73365b-c8eb-461e-8c30-89575ead3bbf",
-                    "expectedControlType": "Vector2",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true

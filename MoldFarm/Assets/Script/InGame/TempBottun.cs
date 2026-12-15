@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
@@ -30,7 +31,8 @@ public class TempBottun : MonoBehaviour
 
     private void GetValue(InputAction.CallbackContext ctx)
     {
-        _vector2 = _buttonMove.action.ReadValue<Vector2>();
+        _vector2 = _buttonMove.action.ReadValue<Vector2>().normalized;
+        Debug.Log(_vector2);
         ButtonMove();
     }
     
@@ -51,22 +53,21 @@ public class TempBottun : MonoBehaviour
         if(!_isSelected) return;
         // 선택 상태로 조작키 아래/ 위
 
-        if (_vector2.x < 0 && _index < 2)
+        if (_vector2.y < 0 && _index < 2 )
         {
             _index++;
             gameObject.transform.position += new Vector3(0,-0.15f,0);
             Debug.Log(_index);
         }
-        else if (_vector2.x > 0 && _index <= 2 && _index != 0)
+        else if (_vector2.y > 0 && _index <= 2 && _index != 0 )
         {
             _index--;
             gameObject.transform.position += new Vector3(0,0.15f,0);
             Debug.Log(_index);
+          
         }
         _arrow.transform.position = _arrowTransform[_index].position;
-        
     }
-
-
+    
 
 }
